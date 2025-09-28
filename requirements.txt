@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+pynput
+numpy
+# Optional (only if USE_RELATIVE=False to use absolute cursor positioning on macOS)
+# pyobjc
